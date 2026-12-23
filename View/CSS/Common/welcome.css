@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #dbeafe,
+        #eef2ff,
+        #f5eaff,
+        #ffffff
+    );
+
+    color: #263238;
+}
+
+.header {
+    background-color: #ffffff;
+    padding: 20px 5%;
+    border-bottom: 2px solid #eeeeee;
+}
+
+.logo {
+    display: inline-block;
+    width: 24%;
+    vertical-align: middle;
+}
+
+.logo h2 {
+    color: #4b45e8;
+    font-size: 26px;
+}
+
+.navigation {
+    display: inline-block;
+    width: 55%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.navigation a {
+    display: inline-block;
+    text-decoration: none;
+    color: #263238;
+    font-size: 16px;
+    margin: 0 12px;
+    padding: 8px 0;
+}
+
+.navigation a:hover {
+    color: #4b45e8;
+}
+
+.login-button {
+    display: inline-block;
+    width: 19%;
+    text-align: right;
+    vertical-align: middle;
+}
+
+.login-button a {
+    display: inline-block;
+    background-color: #4b45e8;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+.login-button a:hover {
+    background-color: #3029bd;
+}
+
+.welcome-section {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 40px;
+
+    background-color: rgba(255, 255, 255, 0.95);
+
+    text-align: center;
+    border-radius: 12px;
+}
+
+.welcome-content {
+    display: inline-block;
+    width: 54%;
+    padding: 35px 20px;
+    vertical-align: middle;
+}
+
+.welcome-content h1 {
+    color: #4b45e8;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.welcome-content h2 {
+    color: #263238;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.welcome-content p {
+    color: #606b7a;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+.get-started {
+    display: inline-block;
+    background-color: #4b45e8;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.get-started:hover {
+    background-color: #3029bd;
+}
+
+
+.learn-more {
+    display: inline-block;
+    border: 2px solid #4b45e8;
+    color: #4b45e8;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.learn-more:hover {
+    background-color: #4b45e8;
+    color: white;
+}
+
+
+.welcome-image {
+    display: inline-block;
+    width: 44%;
+    vertical-align: middle;
+    padding: 10px;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+.about-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 35px;
+    text-align: center;
+    background-color: #e9edff;
+    border-radius: 12px;
+}
+
+.about-section h2 {
+    color: #4b45e8;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+.features-section {
+    max-width: 1200px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.features-section h2 {
+    color: #4b45e8;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+
+.feature-box {
+    display: inline-block;
+    width: 30%;
+    min-height: 170px;
+    background-color: white;
+    padding: 25px 15px;
+    margin: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.feature-box h3 {
+    color: #4b45e8;
+    margin-bottom: 15px;
+}
+
+.feature-box p {
+    color: #606b7a;
+    line-height: 1.6;
+}
+
+
+footer {
+    background-color: #252c45;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .logo,
+    .navigation,
+    .login-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .navigation a {
+        margin: 5px;
+    }
+
+    .welcome-section {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    .welcome-content,
+    .welcome-image {
+        display: block;
+        width: 100%;
+    }
+
+    .welcome-content h1 {
+        font-size: 28px;
+    }
+
+    .welcome-image img {
+        height: 250px;
+    }
+
+    .feature-box {
+        display: block;
+        width: 90%;
+        margin: 15px auto;
+    }
+
+    .about-section {
+        margin: 20px;
+    }
+
+}

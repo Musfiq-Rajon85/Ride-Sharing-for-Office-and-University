@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Admin Panel - AJAX and JSON</title>
+
+    <link rel="stylesheet" href="../CSS/Admin/ajax_style.css">
+
+</head>
+
+<body>
+
+    <h1>Admin Panel - AJAX and JSON</h1>
+
+    <p class="subtitle">
+        Load admin data without reloading the page.
+    </p>
+
+    <div class="card">
+
+        <h2>Admin Dashboard</h2>
+
+        <button onclick="loadDashboard()">Load Dashboard</button>
+
+        <button onclick="loadUsers()">Load Users</button>
+
+        <button onclick="loadRides()">Load Rides</button>
+
+        <button onclick="loadReports()">Load Reports</button>
+
+        <button onclick="loadComplaints()">Load Complaints</button>
+
+    </div>
+
+
+    <div class="card">
+
+        <h2>Search Users</h2>
+
+        <input type="text" id="userName" placeholder="User Name">
+
+        <input type="text" id="userEmail" placeholder="Email">
+
+        <button onclick="loadUsers()">Search Users</button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Search Rides</h2>
+
+        <input type="text" id="rideID" placeholder="Ride ID">
+
+        <input type="text" id="passenger" placeholder="Passenger Name">
+
+        <button onclick="loadRides()">Search Rides</button>
+
+    </div>
+
+
+    <div class="card">
+
+        <h2>Search Reports</h2>
+
+        <input type="text" id="reportID" placeholder="Report ID">
+
+        <button onclick="loadReports()">Search Reports</button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Search Complaints</h2>
+
+        <input type="text" id="complaintID" placeholder="Complaint ID">
+
+        <input type="text" id="complaintUser" placeholder="User Name">
+
+        <button onclick="loadComplaints()">Search Complaints</button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Result</h2>
+
+        <p id="message">Waiting for data...</p>
+
+        <h3>JSON Response</h3>
+
+        <pre id="jsonResult"></pre>
+
+        <h3>Displayed Data</h3>
+
+        <div class="table-container">
+
+            <table id="dataTable"></table>
+
+        </div>
+
+    </div>
+
+
+    <script src="../JavaScript/Admin/admin_ajax.js"></script>
+
+</body>
+</html>
