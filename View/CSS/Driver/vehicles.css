@@ -1,0 +1,33 @@
+.plate {
+    font-family: Consolas, monospace;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+#car + label,
+#bike + label,
+#cng + label,
+#micro + label {
+    margin-bottom: 8px;
+}
+
+.hint {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.box-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.box-head h3 {
+    margin: 0;
+}
+
+.box-head select {
+    width: auto;
+}

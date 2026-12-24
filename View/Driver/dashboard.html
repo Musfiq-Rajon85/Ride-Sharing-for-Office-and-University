@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Dashboard - RideShare</title>
+    <link rel="icon" type="image/png" href="../Images/Driver/icons/logo.png">
+    <link rel="stylesheet" href="../CSS/Driver/style.css">
+    <link rel="stylesheet" href="../CSS/Driver/dashboard.css">
+</head>
+
+<body>
+
+    <img class="bg" src="../Images/Driver/09_personal_dashboard.jpg" alt="City highway in the evening">
+
+    <header>
+        <h1 class="logo"><img src="../Images/Driver/icons/logo.png" alt="RideShare logo" width="34" height="34"> RideShare Driver</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="dashboard.php">Dashboard</a></li>
+                <li><a href="vehicles.php">Vehicles</a></li>
+                <li><a href="../../Controller/Driver/publish_ride.php">Publish Ride</a></li>
+                <li><a href="ride_requests.php">Requests</a></li>
+                <li><a href="profile.php">Profile</a></li>
+                <li><a href="../../Controller/Authentication/logout.php" class="logout" onclick="return logout()">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 id="welcome">Welcome, Rahim!</h2>
+
+        <section class="cards">
+            <div class="card">
+                <img src="../Images/Driver/icons/vehicle.png" alt="Vehicle icon" width="44" height="44">
+                <p class="number" id="totalVehicles">0</p>
+                <p>My Vehicles</p>
+            </div>
+            <div class="card">
+                <img src="../Images/Driver/icons/route.png" alt="Route icon" width="44" height="44">
+                <p class="number" id="activeRides">0</p>
+                <p>Active Rides</p>
+            </div>
+            <div class="card">
+                <img src="../Images/Driver/icons/request.png" alt="Request icon" width="44" height="44">
+                <p class="number" id="pendingRequests">0</p>
+                <p>Pending Requests</p>
+            </div>
+            <div class="card">
+                <img src="../Images/Driver/icons/money.png" alt="Money icon" width="44" height="44">
+                <p class="number" id="totalEarning">0</p>
+                <p>Total Earning</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="box-head">
+                <h3>My Information</h3>
+                <button type="button" class="btn" id="infoBtn" onclick="toggleInfo()">Hide</button>
+            </div>
+            <dl class="info" id="info">
+                <dt>Name</dt>
+                <dd>Rahim Ahmed</dd>
+                <dt>Travels to</dt>
+                <dd>University - AIUB</dd>
+                <dt>Main Vehicle</dt>
+                <dd>Toyota Axio 2018 (4 seats, AC)</dd>
+                <dt>Member Since</dt>
+                <dd>September 2026</dd>
+            </dl>
+        </section>
+
+        <section class="container">
+            <div class="box-head">
+                <h3>My Rides</h3>
+                <select id="rideFilter">
+                    <option value="All">All Rides</option>
+                    <option value="ongoing" selected>Upcoming</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Route</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Seats Left</th>
+                            <th>Fare</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="rideTable"><tr><td colspan="6" class="empty">Your rides are loaded from the database. <a href="dashboard.php">Open the live page</a></td></tr></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="container quick">
+            <h3>Quick Actions</h3>
+            <a href="../../Controller/Driver/publish_ride.php" class="btn">+ Publish a Ride</a>
+            <a href="vehicles.php" class="btn">+ Add Vehicle</a>
+            <a href="ride_requests.php" class="btn green">View Requests</a>
+        </section>
+    </main>
+
+    <footer>
+        Copyright 2026 RideShare - Web Technologies Project
+    </footer>
+
+    <script src="../JavaScript/Driver/dashboard.js"></script>
+</body>
+
+</html>

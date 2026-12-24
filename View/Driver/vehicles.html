@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Management - RideShare</title>
+    <link rel="icon" type="image/png" href="../Images/Driver/icons/logo.png">
+    <link rel="stylesheet" href="../CSS/Driver/style.css">
+    <link rel="stylesheet" href="../CSS/Driver/vehicles.css">
+</head>
+
+<body>
+
+    <img class="bg" src="../Images/Driver/06_vehicle_management.jpg" alt="Car on a highway at sunset">
+
+    <header>
+        <h1 class="logo"><img src="../Images/Driver/icons/logo.png" alt="RideShare logo" width="34" height="34"> RideShare Driver</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="dashboard.php">Dashboard</a></li>
+                <li><a href="vehicles.php" class="active">Vehicles</a></li>
+                <li><a href="../../Controller/Driver/publish_ride.php">Publish Ride</a></li>
+                <li><a href="ride_requests.php">Requests</a></li>
+                <li><a href="profile.php">Profile</a></li>
+                <li><a href="../../Controller/Authentication/logout.php" class="logout" onclick="return logout()">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>My Vehicles</h2>
+
+        <form action="../../Controller/Driver/add_vehicle.php" method="post" onsubmit="return addVehicle()" novalidate>
+            <fieldset>
+                <legend>Add New Vehicle</legend>
+
+                <label>Vehicle Type:</label><br>
+                <input type="radio" id="car" name="type" value="Car" checked onchange="seatLimit()">
+                <label for="car">Car</label>
+                <input type="radio" id="bike" name="type" value="Bike" onchange="seatLimit()">
+                <label for="bike">Bike</label>
+                <input type="radio" id="cng" name="type" value="CNG" onchange="seatLimit()">
+                <label for="cng">CNG</label>
+                <input type="radio" id="micro" name="type" value="Microbus" onchange="seatLimit()">
+                <label for="micro">Microbus</label><br><br>
+
+                <label for="model">Brand and Model:</label><br>
+                <input type="text" id="model" name="model" placeholder="e.g. Toyota Axio 2018"><br><br>
+
+                <label for="plate">Number Plate:</label><br>
+                <input type="text" id="plate" name="plate" placeholder="e.g. DHAKA METRO-GA 12-3456"><br><br>
+
+                <label for="color">Color:</label><br>
+                <select id="color" name="color">
+                    <option value="White">White</option>
+                    <option value="Black">Black</option>
+                    <option value="Silver">Silver</option>
+                    <option value="Blue">Blue</option>
+                    <option value="Red">Red</option>
+                </select><br><br>
+
+                <label for="seats">Passenger Seats:</label><br>
+                <input type="number" id="seats" name="seats" value="4">
+                <p class="hint" id="seatHint">A Car can have 1 to 6 seats.</p>
+
+                <label>Facilities:</label><br>
+                <input type="checkbox" id="ac" name="facility[]" value="AC">
+                <label for="ac">AC</label>
+                <input type="checkbox" id="music" name="facility[]" value="Music">
+                <label for="music">Music</label>
+                <input type="checkbox" id="luggage" name="facility[]" value="Luggage">
+                <label for="luggage">Luggage Space</label><br><br>
+            </fieldset>
+
+            <p id="error" class="form-message error"></p>
+
+            <input type="submit" value="Add Vehicle">
+            <input type="reset" value="Reset">
+        </form>
+
+        <section class="container">
+            <div class="table-wrap">
+                <table>
+                    <caption>Vehicle List</caption>
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Model</th>
+                            <th>Number Plate</th>
+                            <th>Color</th>
+                            <th>Seats</th>
+                            <th>Facilities</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="vehicleTable"><tr><td colspan="7" class="empty">Your vehicles are loaded from the database. <a href="vehicles.php">Open the live page</a></td></tr></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Copyright 2026 RideShare - Web Technologies Project
+    </footer>
+
+    <script src="../JavaScript/Driver/vehicles.js"></script>
+</body>
+
+</html>
