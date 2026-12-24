@@ -1,0 +1,66 @@
+h2 {
+    max-width: 960px;
+}
+
+.summary {
+    max-width: 960px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.count-box {
+    display: inline-block;
+    width: 30%;
+    margin: 0 1%;
+    padding: 16px;
+    font-weight: 600;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
+}
+
+.count-box strong {
+    display: block;
+    font-size: 30px;
+}
+
+.pending-box strong {
+    color: var(--orange);
+}
+
+.accepted-box strong {
+    color: var(--green);
+}
+
+.rejected-box strong {
+    color: var(--red);
+}
+
+tfoot td {
+    font-weight: 700;
+    color: var(--primary);
+    background-color: #eef2ff;
+}
+
+@media (max-width: 480px) {
+    .count-box {
+        display: block;
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+.box-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.box-head h3 {
+    margin: 0;
+}
+
+.box-head select {
+    width: auto;
+}

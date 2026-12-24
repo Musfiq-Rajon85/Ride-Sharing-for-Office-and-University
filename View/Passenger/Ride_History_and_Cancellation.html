@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ride History and Cancellation</title>
+    <link rel="stylesheet" href="../CSS/Passenger/Ride_History_and_Cancellation.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ride Sharing for Office and University</h1>
+    </header>
+
+    <nav>
+        <a href="Search_and_Filter_Rides.html">Search And Filter Rides</a>
+        <a href="Book_a_Seat.html">Book a Seat</a>
+        <a href="Ride_History_and_Cancellation.html">Ride History And Cancellation</a>
+        <a href="../Common/main_dashboard.html">Back</a>
+    </nav>
+
+    <main>
+
+        <h2>My Ride History</h2>
+        <p>View your bookings and manage ride cancellations.</p>
+
+        <section>
+
+            <h3>My Ride History</h3>
+
+            <table id="dataTable">
+
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Ride ID</th>
+                    <th>Pickup</th>
+                    <th>Destination</th>
+                    <th>Date</th>
+                    <th>Departure</th>
+                    <th>Seats</th>
+                    <th>Total Fare</th>
+                    <th>Status</th>
+                </tr>
+
+            </table>
+
+            <p id="message"></p>
+
+            <pre id="jsonResult"></pre>
+
+        </section>
+
+        <section id="ride-details">
+
+            <h3>Cancel Upcoming Ride</h3>
+
+            <form action="../../Controller/Passenger/cancel_ride.php" method="post">
+
+                <label for="booking-id">Booking ID:</label>
+
+                <input type="number"
+                       id="booking-id"
+                       name="booking_id"
+                       min="1"
+                       required>
+
+                <br><br>
+
+                <label for="reason">Cancellation Reason:</label>
+
+                <select id="reason" name="cancel_reason" required>
+                    <option value="">Select a reason</option>
+                    <option value="Schedule Change">Schedule Change</option>
+                    <option value="Personal Reason">Personal Reason</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <br><br>
+
+                <input type="submit"
+                       name="cancelRide"
+                       value="Cancel Ride">
+
+            </form>
+
+        </section>
+
+        <p class="back-link">
+            <a href="Search_and_Filter_Rides.html">Back to Search Rides</a>
+        </p>
+
+    </main>
+
+    <footer>
+        <p>Ride Sharing for Office and University</p>
+    </footer>
+
+    <script src="../JavaScript/Passenger/passenger_ajax.js"></script>
+
+    <script>
+        window.onload = function() {
+            loadPassengerHistory();
+        };
+    </script>
+
+</body>
+</html>

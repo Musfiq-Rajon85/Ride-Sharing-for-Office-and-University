@@ -1,0 +1,27 @@
+h2 {
+    box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
+}
+
+fieldset input[type="checkbox"] + label {
+    margin-bottom: 8px;
+}
+
+.hint {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.earning {
+    margin: 18px 0 0;
+    padding: 12px 14px;
+    font-weight: 600;
+    background: #eef2ff;
+    border-left: 6px solid var(--primary);
+    border-radius: 8px;
+}
+
+#earning {
+    font-size: 20px;
+    color: var(--primary);
+}

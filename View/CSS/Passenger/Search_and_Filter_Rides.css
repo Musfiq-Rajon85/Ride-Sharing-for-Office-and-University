@@ -1,0 +1,216 @@
+
+body {
+
+    background-image: url("../../Images/Passenger/Ride_Sharing_For_office_and_University.png");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+    background-color: #f4fbf4;
+    color: #333333;
+    margin: 0;
+
+}
+
+
+header {
+
+    background-color: #1F2F4F;
+    color: white;
+    text-align: center;
+    padding: 15px;
+
+}
+
+
+nav {
+
+    background-color: #dde3f0;
+    padding: 15px;
+    text-align: center;
+
+}
+
+nav a {
+
+    color: #1F2F4F;
+    margin: 10px;
+    text-decoration: none;
+
+}
+
+nav a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+main {
+
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 15px;
+
+}
+
+
+section {
+
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    overflow-x: auto;
+
+}
+
+
+h2 {
+
+    color: #1F2F4F;
+
+}
+
+
+input,
+select {
+
+    padding: 8px;
+    border: 1px solid #aaaaaa;
+    border-radius: 5px;
+
+}
+
+input:focus,
+select:focus {
+
+    outline: 2px solid #9bb9e5;
+
+}
+
+
+button {
+
+    background-color: #1F2F4F;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+button:hover {
+
+    background-color: #314A73;
+
+}
+
+
+table {
+
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+
+}
+
+th,
+td {
+
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: center;
+    white-space: nowrap;
+
+}
+
+th {
+
+    background-color: #1F2F4F;
+    color: white;
+
+}
+
+td {
+
+    background-color: #ffffff;
+
+}
+
+tr:nth-child(even) td {
+
+    background-color: #f4f6fb;
+
+}
+
+
+td button {
+
+    background-color: #1F2F4F;
+    color: white;
+    padding: 8px 12px;
+
+}
+
+td button:hover {
+
+    background-color: #314A73;
+
+}
+
+
+#message {
+
+    margin-top: 15px;
+    font-weight: bold;
+    color: #1F2F4F;
+
+}
+
+
+#jsonResult {
+
+    display: none;
+
+}
+
+
+footer {
+
+    background-color: #1F2F4F;
+    color: white;
+    text-align: center;
+    padding: 15px;
+
+}
+
+
+@media (max-width: 768px) {
+
+    main {
+
+        padding: 10px;
+
+    }
+
+    section {
+
+        padding: 15px;
+
+    }
+
+    nav a {
+
+        display: inline-block;
+        margin: 5px;
+
+    }
+
+}

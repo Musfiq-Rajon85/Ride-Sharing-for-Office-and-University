@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Seat</title>
+    <link rel="stylesheet" href="../CSS/Passenger/Book_a_Seat.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ride Sharing for Office and University</h1>
+    </header>
+
+    <nav>
+        <a href="Search_and_Filter_Rides.html">Search And Filter Rides</a> |
+        <a href="Search_and_Filter_Rides.html">Book a Seat</a> |
+        <a href="Ride_History_and_Cancellation.html">Ride History And Cancellation</a> |
+        <a href="../Common/main_dashboard.html">Back</a>
+    </nav>
+
+    <section class="heading">
+        <h2>Book a Seat</h2>
+        <p>Review ride details and request your seat.</p>
+    </section>
+
+    <main>
+
+        <section class="ride-details">
+
+            <h2>Selected Ride Details</h2>
+
+            <table>
+
+                <tr>
+                    <th>Pickup Location</th>
+                    <td id="pickupDetails">Loading...</td>
+                </tr>
+
+                <tr>
+                    <th>Destination</th>
+                    <td id="destinationDetails">Loading...</td>
+                </tr>
+
+                <tr>
+                    <th>Ride Date</th>
+                    <td id="dateDetails">Loading...</td>
+                </tr>
+
+                <tr>
+                    <th>Departure Time</th>
+                    <td id="timeDetails">Loading...</td>
+                </tr>
+
+                <tr>
+                    <th>Driver</th>
+                    <td id="driverDetails">Loading...</td>
+                </tr>
+
+                <tr>
+                    <th>Vehicle</th>
+                    <td id="vehicleDetails">Loading...</td>
+                </tr>
+
+                <tr>
+                    <th>Available Seats</th>
+                    <td id="availableDetails">Loading...</td>
+                </tr>
+
+                <tr>
+                    <th>Fare per Seat</th>
+                    <td id="fareDetails">Loading...</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <section class="booking-info">
+
+            <h2>Booking Information</h2>
+
+            <form action="../../Controller/Passenger/book_seat.php"
+                  method="post"
+                  onsubmit="return bookSeat()">
+
+                <label for="ride-id">Ride ID</label>
+
+                <input type="number"
+                       id="ride-id"
+                       name="ride_id"
+                       min="1"
+                       required
+                       readonly>
+
+                <br><br>
+
+
+                <label for="seats">Number of Seats</label>
+
+                <input type="number"
+                       id="seats"
+                       name="seats"
+                       min="1"
+                       required
+                       oninput="calculateFare()">
+
+                <br><br>
+
+
+                <label for="request-date">Request Date</label>
+
+                <input type="date"
+                       id="request-date"
+                       name="request_date"
+                       required>
+
+                <br><br>
+
+
+                <label for="status">Status</label>
+
+                <select id="status" name="status" disabled>
+
+                    <option value="Pending" selected>
+                        Pending
+                    </option>
+
+                </select>
+
+                <br><br>
+
+
+                <div class="total-fare">
+
+                    <b>Total Fare:</b>
+
+                    <span id="totalFare">0 BDT</span>
+
+                </div>
+
+                <p id="bookingMessage">
+                    Please select a ride first.
+                </p>
+
+                <br>
+
+                <input type="submit"
+                       id="confirmBooking"
+                       value="Confirm Booking"
+                       disabled>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>Ride Sharing for Office and University</p>
+
+    </footer>
+
+
+    <script src="../JavaScript/Passenger/Book_a_Seat.js"></script>
+
+</body>
+
+</html>

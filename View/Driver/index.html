@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ride sharing for office and university">
+    <title>RideShare - Home</title>
+    <link rel="icon" type="image/png" href="../Images/Driver/icons/logo.png">
+    <link rel="stylesheet" href="../CSS/Driver/style.css">
+    <link rel="stylesheet" href="../CSS/Driver/home.css">
+</head>
+
+<body>
+
+    <img class="bg" src="../Images/Driver/01_home_hero.jpg" alt="City skyline at sunrise">
+
+    <header>
+        <h1 class="logo"><img src="../Images/Driver/icons/logo.png" alt="RideShare logo" width="34" height="34"> RideShare</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="../Common/loginPage.html">Login</a></li>
+                <li><a href="../Common/Registration.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Share Your Daily Ride</h2>
+            <p>Ride sharing for <strong>office</strong> and <strong>university</strong>.
+                Drivers publish their daily route, passengers book a seat.
+                Save money, save time and reduce traffic.</p>
+            <a href="../Common/Registration.html" class="hero-btn">Create Account</a>
+            <a href="../Common/loginPage.html" class="hero-btn light">Login</a>
+        </section>
+
+        <section class="container">
+            <h3>Driver Features</h3>
+            <div class="feature" id="feature1" onmouseover="over('feature1')" onmouseout="out('feature1')">
+                <img src="../Images/Driver/icons/vehicle.png" alt="Vehicle icon" width="48" height="48">
+                <h4>Vehicle Management</h4>
+                <p>Add your car, bike or microbus with plate number and seats.</p>
+            </div>
+            <div class="feature" id="feature2" onmouseover="over('feature2')" onmouseout="out('feature2')">
+                <img src="../Images/Driver/icons/route.png" alt="Route icon" width="48" height="48">
+                <h4>Publish a Ride</h4>
+                <p>Share your route, date, time, seats and fare per seat.</p>
+            </div>
+            <div class="feature" id="feature3" onmouseover="over('feature3')" onmouseout="out('feature3')">
+                <img src="../Images/Driver/icons/request.png" alt="Request icon" width="48" height="48">
+                <h4>Ride Requests</h4>
+                <p>Accept or reject passengers who want to join your ride.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Copyright 2026 RideShare - Web Technologies Project
+    </footer>
+
+    <script src="../JavaScript/Driver/home.js"></script>
+</body>
+
+</html>

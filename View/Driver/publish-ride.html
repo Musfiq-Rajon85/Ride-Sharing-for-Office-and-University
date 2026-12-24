@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publish a Ride - RideShare</title>
+    <link rel="icon" type="image/png" href="../Images/Driver/icons/logo.png">
+    <link rel="stylesheet" href="../CSS/Driver/style.css">
+    <link rel="stylesheet" href="../CSS/Driver/publish-ride.css">
+</head>
+
+<body>
+
+    <img class="bg" src="../Images/Driver/05_route_map.jpg" alt="Map with pick up and drop off points">
+
+    <header>
+        <h1 class="logo"><img src="../Images/Driver/icons/logo.png" alt="RideShare logo" width="34" height="34"> RideShare Driver</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="dashboard.php">Dashboard</a></li>
+                <li><a href="vehicles.php">Vehicles</a></li>
+                <li><a href="../../Controller/Driver/publish_ride.php" class="active">Publish Ride</a></li>
+                <li><a href="ride_requests.php">Requests</a></li>
+                <li><a href="profile.php">Profile</a></li>
+                <li><a href="../../Controller/Authentication/logout.php" class="logout" onclick="return logout()">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Publish a Ride</h2>
+
+        <form action="../../Controller/Driver/publish_ride.php" method="post" onsubmit="return publishRide()" novalidate>
+            <fieldset>
+                <legend>Route</legend>
+
+                <label for="vehicle">Select Vehicle:</label><br>
+                <select id="vehicle" name="vehicle">
+                    <option value="">Your vehicles are listed on the live page (publish_ride.php)</option>
+                </select><br><br>
+
+                <label>Ride For:</label><br>
+                <input type="radio" id="university" name="ridefor" value="University" checked>
+                <label for="university">University</label>
+                <input type="radio" id="office" name="ridefor" value="Office">
+                <label for="office">Office</label><br><br>
+
+                <label for="from">From (Pickup Point):</label><br>
+                <input type="text" id="from" name="from" list="places" placeholder="e.g. Uttara Sector 7"><br><br>
+
+                <label for="to">To (Destination):</label><br>
+                <input type="text" id="to" name="to" list="places" placeholder="e.g. AIUB, Kuril"><br><br>
+
+                <datalist id="places">
+                    <option value="Uttara Sector 7">
+                    <option value="Mirpur 10">
+                    <option value="Dhanmondi 27">
+                    <option value="Banani">
+                    <option value="Gulshan 1">
+                    <option value="Motijheel">
+                    <option value="AIUB, Kuril">
+                    <option value="NSU, Bashundhara">
+                    <option value="BRAC University, Merul Badda">
+                </datalist>
+            </fieldset>
+
+            <fieldset>
+                <legend>Date, Time and Seats</legend>
+
+                <label for="date">Date:</label><br>
+                <input type="date" id="date" name="date"><br><br>
+
+                <label for="time">Departure Time:</label><br>
+                <select id="time" name="time">
+                    <option value="7:00 AM">7:00 AM</option>
+                    <option value="7:30 AM">7:30 AM</option>
+                    <option value="8:00 AM" selected>8:00 AM</option>
+                    <option value="8:30 AM">8:30 AM</option>
+                    <option value="9:00 AM">9:00 AM</option>
+                    <option value="5:00 PM">5:00 PM</option>
+                    <option value="5:30 PM">5:30 PM</option>
+                    <option value="6:00 PM">6:00 PM</option>
+                </select><br><br>
+
+                <label for="seats">Available Seats:</label><br>
+                <input type="number" id="seats" name="seats" value="3" oninput="showEarning()"><br><br>
+
+                <label for="fare">Fare per Seat (Taka):</label><br>
+                <input type="number" id="fare" name="fare" placeholder="e.g. 120" oninput="showEarning()"><br><br>
+
+                <p class="earning">Maximum earning: <span id="earning">0</span> Taka</p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Ride Rules</legend>
+
+                <input type="checkbox" id="nosmoke" name="rules[]" value="No Smoking" checked>
+                <label for="nosmoke">No Smoking</label>
+                <input type="checkbox" id="femaleonly" name="rules[]" value="Female Only">
+                <label for="femaleonly">Female Only</label>
+                <input type="checkbox" id="return" name="rules[]" value="Return Trip">
+                <label for="return">Return Trip Available</label><br><br>
+
+                <label for="notes">Notes for Passengers:</label><br>
+                <textarea id="notes" name="notes" rows="3" maxlength="100" oninput="countNotes()"></textarea>
+                <p class="hint">Characters: <span id="count">0</span> / 100</p>
+            </fieldset>
+
+            <p id="error" class="form-message error"></p>
+
+            <input type="submit" value="Publish Ride">
+            <input type="reset" value="Reset">
+        </form>
+
+        <section class="container">
+            <div class="table-wrap">
+                <table>
+                    <caption>My Published Rides</caption>
+                    <thead>
+                        <tr>
+                            <th>Route</th>
+                            <th>Date and Time</th>
+                            <th>Seats</th>
+                            <th>Fare</th>
+                            <th>Rules</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="rideTable"><tr><td colspan="6" class="empty">Your rides are loaded from the database. <a href="../../Controller/Driver/publish_ride.php">Open the live page</a></td></tr></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Copyright 2026 RideShare - Web Technologies Project
+    </footer>
+
+    <script src="../JavaScript/Driver/publish-ride.js"></script>
+</body>
+
+</html>

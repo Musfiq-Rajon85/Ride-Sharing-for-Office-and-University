@@ -1,0 +1,467 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+    color: #263238;
+     background-color: #eef3f7;
+    line-height: 1.6;
+}
+
+
+.header {
+
+    position: relative;
+    z-index: 10;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dfe7ed;
+    padding: 18px 5%;
+}
+
+.header-content {
+
+    max-width: 1180px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+.logo {
+
+    display: inline-block;
+    vertical-align: middle;
+
+    color: #278b91;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+
+    margin-right: 45px;
+}
+
+
+.navigation {
+
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.navigation a {
+
+    display: inline-block;
+
+    color: #354454;
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 10px 14px;
+    margin: 0 3px;
+}
+
+.navigation a:hover {
+
+    color: #278b91;
+    background-color: #edf8f8;
+}
+
+
+.login-link {
+
+    display: inline-block;
+    vertical-align: middle;
+
+    background-color: #269fa4;
+    color: #ffffff;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 10px 20px;
+    margin-left: 35px;
+
+    border: 1px solid #269fa4;
+    border-radius: 7px;
+}
+
+.login-link:hover {
+
+    background-color: #187d83;
+    border-color: #187d83;
+}
+
+
+.ride {
+    position: relative;
+
+    min-height: 470px;
+    padding: 90px 20px;
+
+    text-align: center;
+    color: #ffffff;
+
+    background-image:
+        linear-gradient(
+            rgba(17, 105, 116, 0.92),
+            rgba(46, 173, 174, 0.86)
+        ),
+        url("../../Images/Common/ride-sharing_bg.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+
+.ride-content {
+
+    position: relative;
+    z-index: 2;
+
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+
+.Ride-Sharing {
+
+    color: #27979c;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+
+.ride .Ride-Sharing {
+    color: #c8ffff;
+}
+
+
+.ride h1 {
+
+    font-size: 46px;
+    line-height: 1.2;
+
+    margin-bottom: 18px;
+}
+
+
+.rides-copy {
+
+    max-width: 720px;
+    margin: 0 auto 30px;
+
+    font-size: 18px;
+    color: #efffff;
+}
+
+
+.primary-button {
+
+    display: inline-block;
+
+    background-color: #ffffff;
+    color: #187d83;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 12px 24px;
+
+    border: 1px solid #ffffff;
+    border-radius: 7px;
+}
+
+.primary-button:hover {
+
+    background-color: #e5f4f4;
+    color: #116971;
+}
+
+
+.section {
+
+    max-width: 1180px;
+
+    margin: 0 auto;
+    padding: 65px 24px;
+}
+
+
+.section-heading {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+.section-heading h2 {
+
+    color: #263f53;
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+
+.section-heading p:last-child {
+    color: #667788;
+}
+
+
+.feature-list {
+
+    text-align: center;
+    font-size: 0;
+}
+
+
+.feature-card {
+
+    display: inline-block;
+    vertical-align: top;
+
+    width: 23%;
+    min-height: 225px;
+
+    margin: 0 0.8% 20px;
+    padding: 25px 22px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #e2e9ef;
+    border-radius: 12px;
+
+    box-shadow: 0 8px 25px rgba(31, 65, 86, 0.07);
+
+    text-align: left;
+    font-size: 14px;
+
+    overflow: hidden;
+}
+
+
+.feature-number {
+
+    display: block;
+
+    color: #27979c;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+
+.feature-card h3 {
+
+    color: #263f53;
+
+    font-size: 19px;
+
+    margin: 10px 0;
+}
+
+
+.feature-card p {
+
+    color: #667788;
+
+    font-size: 14px;
+}
+
+.roles-section {
+    padding-top: 35px;
+}
+
+
+.role-list {
+
+    text-align: center;
+    font-size: 0;
+}
+
+
+.role-card {
+
+    display: inline-block;
+    vertical-align: top;
+
+    width: 23%;
+    min-height: 170px;
+
+    margin: 0 0.8% 20px;
+    padding: 25px 22px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #e2e9ef;
+    border-top: 4px solid #269fa4;
+    border-radius: 10px;
+
+    box-shadow: 0 8px 25px rgba(31, 65, 86, 0.07);
+
+    text-align: left;
+    font-size: 14px;
+}
+
+
+.role-card h3 {
+
+    color: #263f53;
+
+    font-size: 19px;
+
+    margin-bottom: 10px;
+}
+
+
+.role-card p {
+    color: #667788;
+
+    font-size: 14px;
+}
+
+.bottom-btn {
+
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    padding: 36px 20px;
+
+    background-color: #e5f4f4;
+
+    border: 1px solid #cce8e8;
+
+    border-radius: 14px;
+}
+
+
+.bottom-btn h2 {
+
+    color: #263f53;
+
+    margin-bottom: 8px;
+}
+
+
+.bottom-btn p {
+    color: #667788;
+
+    margin-bottom: 20px;
+}
+
+
+footer {
+    position: relative;
+
+    background-color: #202d40;
+    color: #ffffff;
+
+    text-align: center;
+
+    padding: 25px;
+
+    line-height: 1.9;
+
+    overflow: hidden;
+}
+
+
+.top-link {
+    display: inline-block;
+
+    color: #c8ffff;
+    text-decoration: none;
+
+    margin-top: 8px;
+    padding: 4px 10px;
+}
+
+
+.top-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+
+    .header {
+        padding: 18px 15px;
+    }
+
+    .header-content {
+        max-width: 100%;
+    }
+
+    .logo,
+    .navigation,
+    .login-link {
+        display: block;
+
+        margin: 10px auto;
+    }
+
+    .navigation a {
+        display: inline-block;
+
+        padding: 8px 9px;
+        margin: 2px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 65px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-copy {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 45px 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .feature-card,
+    .role-card {
+        display: block;
+
+        width: 100%;
+
+        margin: 0 0 18px;
+    }
+
+}
