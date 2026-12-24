@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background: #f3f5f8;
+    color: #1b2a41;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    margin: 20px;
+    background: white;
+    border: 1px solid #e1e6ee;
+    border-radius: 12px;
+    padding: 32px;
+}
+
+.auth-card h2 {
+    margin: 0 0 4px 0;
+}
+
+.subtitle {
+    margin: 0 0 16px 0;
+    color: #667085;
+}
+
+label {
+    display: block;
+    margin: 12px 0 4px 0;
+    font-size: 13px;
+    color: #667085;
+}
+
+input, select {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #cfd6e2;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+    color: #1b2a41;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+.row div {
+    flex: 1;
+}
+
+#error {
+    color: #c0392b;
+    font-size: 13px;
+    min-height: 18px;
+    margin: 12px 0;
+}
+
+input[type="submit"] {
+    background: #0e8a82;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+.switch-text {
+    text-align: center;
+    font-size: 14px;
+    color: #667085;
+    margin-top: 14px;
+}
+
+.switch-text a {
+    color: #0e8a82;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.success-message {
+    color: #1f8a4c;
+    font-size: 14px;
+    margin: 0 0 12px 0;
+}
